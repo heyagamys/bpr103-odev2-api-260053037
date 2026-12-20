@@ -1,0 +1,18 @@
+[
+  {"id":1,"ad":"Türk Kahvesi","kategori":"kahve","fiyat":85,"aciklama":"Geleneksel Türk kahvesi.","vejetaryen":true,"stokta":true},
+  {"id":2,"ad":"Americano","kategori":"kahve","fiyat":100,"aciklama":"Espresso ve sıcak su.","vejetaryen":true,"stokta":true},
+  {"id":3,"ad":"Latte","kategori":"kahve","fiyat":125,"aciklama":"Espresso ve süt.","vejetaryen":true,"stokta":true},
+  {"id":4,"ad":"Mocha","kategori":"kahve","fiyat":140,"aciklama":"Çikolatalı sütlü kahve.","vejetaryen":true,"stokta":true},
+  {"id":5,"ad":"Limonata","kategori":"soguk-icecek","fiyat":90,"aciklama":"Taze limonlu içecek.","vejetaryen":true,"stokta":true},
+  {"id":6,"ad":"Smoothie","kategori":"soguk-icecek","fiyat":150,"aciklama":"Taze meyve karışımı.","vejetaryen":true,"stokta":true},
+  {"id":7,"ad":"Ice Americano","kategori":"soguk-icecek","fiyat":110,"aciklama":"Buzlu Americano.","vejetaryen":true,"stokta":true},
+  {"id":8,"ad":"Matcha Latte","kategori":"soguk-icecek","fiyat":160,"aciklama":"Sütlü soğuk matcha.","vejetaryen":true,"stokta":false},
+  {"id":9,"ad":"Cheesecake","kategori":"tatli","fiyat":180,"aciklama":"Krem peynirli tatlı.","vejetaryen":true,"stokta":true},
+  {"id":10,"ad":"Tiramisu","kategori":"tatli","fiyat":170,"aciklama":"Kahveli İtalyan tatlısı.","vejetaryen":true,"stokta":true},
+  {"id":11,"ad":"San Sebastian","kategori":"tatli","fiyat":190,"aciklama":"Kremamsı peynirli kek.","vejetaryen":true,"stokta":true},
+  {"id":12,"ad":"Brownie","kategori":"tatli","fiyat":145,"aciklama":"Yoğun çikolatalı kek.","vejetaryen":true,"stokta":false},
+  {"id":13,"ad":"Kaşarlı Tost","kategori":"atistirmalik","fiyat":130,"aciklama":"Eritilmiş kaşarlı tost.","vejetaryen":true,"stokta":true},
+  {"id":14,"ad":"Tavuklu Wrap","kategori":"atistirmalik","fiyat":210,"aciklama":"Tavuk ve sebzeli dürüm.","vejetaryen":false,"stokta":true},
+  {"id":15,"ad":"Sandviç","kategori":"atistirmalik","fiyat":175,"aciklama":"Hindi füme ve sebzeli sandviç.","vejetaryen":false,"stokta":true},
+  {"id":16,"ad":"Patates Kızartması","kategori":"atistirmalik","fiyat":110,"aciklama":"Çıtır patates kızartması.","vejetaryen":true,"stokta":true}
+]
